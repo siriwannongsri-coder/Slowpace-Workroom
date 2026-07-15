@@ -9,7 +9,13 @@ const anuphan = Anuphan({
   display: "swap",
 });
 
-const SITE_URL = "https://slowpaceworkroom.co"; // TODO: เปลี่ยนเป็นโดเมนจริงก่อน deploy
+/**
+ * URL ของเว็บสำหรับ resolve ลิงก์ OG/canonical
+ * - prod (Vercel): ใช้ค่า default ด้านล่าง หรือ override ด้วย env NEXT_PUBLIC_SITE_URL
+ * - local dev: ไม่ต้องตั้งอะไร — OG ชี้ไป prod URL ซึ่งเป็นพฤติกรรมที่ถูกต้อง
+ */
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://slowpace-workroom.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
