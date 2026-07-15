@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── Slowpace Workroom palette ─────────────────────────── */
+  /* Warm creams */
+  --color-cream-50: #fbf9f4;
+  --color-cream-100: #f6f0e6;
+  --color-cream-200: #ede3d2;
+  --color-cream-300: #e2d4bd;
+
+  /* Soft wood browns */
+  --color-wood-200: #dccdb6;
+  --color-wood-300: #c8b193;
+  --color-wood-400: #ad9273;
+  --color-wood-500: #93775a;
+  --color-wood-600: #775e46;
+  --color-wood-700: #5b4735;
+  --color-wood-800: #423428;
+  --color-wood-900: #2e241c;
+
+  /* Olive green accents */
+  --color-olive-100: #eef0e1;
+  --color-olive-200: #d9ddc0;
+  --color-olive-300: #b3bb8a;
+  --color-olive-400: #97a267;
+  --color-olive-500: #7d894e;
+  --color-olive-600: #646f3c;
+  --color-olive-700: #4d5530;
+
+  /* Typography */
+  --font-sans: var(--font-anuphan), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream-50 text-wood-800 antialiased;
+}
+
+::selection {
+  @apply bg-olive-200 text-wood-900;
+}
